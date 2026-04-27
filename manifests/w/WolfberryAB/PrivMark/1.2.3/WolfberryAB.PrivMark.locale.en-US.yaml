@@ -1,0 +1,25 @@
+# Created using winget CLI
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.9.0.schema.json
+
+PackageIdentifier: WolfberryAB.PrivMark
+PackageVersion: 1.2.3
+PackageLocale: en-US
+Publisher: Wolfberry AB
+PublisherUrl: https://wolfberry.se
+PublisherSupportUrl: https://github.com/wolfberry-ab/privmark/issues
+PackageName: PrivMark
+PackageUrl: https://privmark.app
+License: Proprietary
+Copyright: Copyright (c) 2026 Wolfberry AB
+ShortDescription: A privacy-first desktop markdown editor with live preview, dark mode, and AI-assisted writing.
+Description: PrivMark is a Typora-like desktop markdown editor with AI-assisted features. It provides live preview, split-pane editing, syntax-highlighted code blocks, WYSIWYG editing, and cross-platform support.
+Tags:
+  - markdown
+  - editor
+  - markdown-editor
+  - writing
+  - notes
+  - productivity
+  - privacy
+ManifestType: defaultLocale
+ManifestVersion: 1.9.0

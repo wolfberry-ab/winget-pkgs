@@ -1,0 +1,31 @@
+# Created using winget CLI
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.9.0.schema.json
+
+PackageIdentifier: WolfberryAB.PrivMark
+PackageVersion: 1.2.3
+InstallerType: nsis
+Scope: user
+InstallModes:
+  - interactive
+  - silent
+  - silentWithProgress
+InstallerSwitches:
+  Silent: /S
+  SilentWithProgress: /S
+  InstallLocation: /D=<INSTALLPATH>
+UpgradeBehavior: install
+FileExtensions:
+  - md
+  - markdown
+  - txt
+  - mermaid
+  - mmd
+Installers:
+  - Architecture: x64
+    InstallerUrl: https://github.com/wolfberry-ab/privmark/releases/download/v1.2.3/PrivMark-Setup-1.2.3-x64.exe
+    InstallerSha256: 9560190631490FF0648049BF8C6E42576A317056CE54FF161C94DC234D3F1306
+  - Architecture: arm64
+    InstallerUrl: https://github.com/wolfberry-ab/privmark/releases/download/v1.2.3/PrivMark-Setup-1.2.3-arm64.exe
+    InstallerSha256: 85F0A3DF8233308AB3BAB0828FD340B6EF9566989B494C478534F2F8EF15E032
+ManifestType: installer
+ManifestVersion: 1.9.0
